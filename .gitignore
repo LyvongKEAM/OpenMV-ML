@@ -1,0 +1,15 @@
+projects/
+datasets/
+yolov5/
+runs/
+*.pt
+*.tflite
+*.keras
+*.h5
+*.onnx
+*.zip
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.vscode/
+Thumbs.db

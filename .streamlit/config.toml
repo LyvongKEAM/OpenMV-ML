@@ -1,0 +1,22 @@
+[theme]
+base = "dark"
+primaryColor = "#3D8FD6"
+backgroundColor = "#1E1F22"
+secondaryBackgroundColor = "#2B2D30"
+textColor = "#D4D4D4"
+borderColor = "#3C3F44"
+showWidgetBorder = true
+baseRadius = "small"
+font = "sans-serif"
+codeFont = "monospace"
+
+[theme.sidebar]
+backgroundColor = "#25272B"
+secondaryBackgroundColor = "#2F3237"
+borderColor = "#3C3F44"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 4096
